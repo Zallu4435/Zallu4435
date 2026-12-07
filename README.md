@@ -15,7 +15,7 @@
   &nbsp;/&nbsp;
   <a href="https://www.linkedin.com/in/muhammed-nazal-k">LinkedIn</a>
   &nbsp;/&nbsp;
-  <a href="https://drive.google.com/file/d/1tR6mKAJW3c65qNLK8psnLE-qjw1ubMOX/view">Resume</a>
+  <a href="https://drive.google.com/file/d/1Gwm_y3_hli_3EtDRHALAuHp2IJWtzYGs/view">Resume</a>
 </p>
 
 ---
